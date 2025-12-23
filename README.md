@@ -1,0 +1,2 @@
+# CursorFun
+Cursor project fun
